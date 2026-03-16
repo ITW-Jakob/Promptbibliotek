@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(npm install zustand immer nanoid)",
+      "Bash(npm install -D tailwindcss @tailwindcss/vite lucide-react)",
+      "Bash(npm view @tailwindcss/vite versions --json)",
+      "Bash(npm view @tailwindcss/vite@4.2.1 peerDependencies)",
+      "Bash(npm install -D vite@^7)",
+      "Bash(npm install -D @vitejs/plugin-react@^5 tailwindcss @tailwindcss/vite lucide-react)",
+      "Bash(npx tsc --noEmit)",
+      "Bash(npm run build)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(taskkill //f //im node.exe)",
+      "Bash(npx vite build)",
+      "Bash(npm install @dnd-kit/core @dnd-kit/sortable @dnd-kit/utilities)"
+    ]
+  }
+}

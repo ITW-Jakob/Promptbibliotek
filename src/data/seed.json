@@ -1,0 +1,1400 @@
+{
+  "version": 3,
+  "tags": [],
+  "deler": [
+    {
+      "id": "del_1",
+      "name": "Intro",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_1",
+          "text": "Hvor mange feriedager kan jeg overføre hvert år i Norge?",
+          "order": 0
+        },
+        {
+          "id": "prompt_2",
+          "text": "Hvor mange feriedager kan jeg overføre hvert år i Norge? Bruk kun lovdata.no",
+          "order": 1
+        },
+        {
+          "id": "prompt_3",
+          "text": "Hva er de fem høyeste fjelltoppene i Norge?\nGi svaret i en tabell med kolonnene navn, høyde over havet, kommune, fylke",
+          "order": 2
+        },
+        {
+          "id": "prompt_4",
+          "text": "Gjør dette til en Excel-fil",
+          "order": 3
+        },
+        {
+          "id": "prompt_5",
+          "text": "Hjelp meg å lage en prosjektplan.\nSpør om det du lurer på.",
+          "order": 4
+        },
+        {
+          "id": "prompt_6",
+          "text": "Opprett en tabell med 10 anbefalte aksjer. Legg til en kolonne med navnet \"Kommentar\" og gi en kort forklaring på hvorfor det er fordelaktig å investere i hver av disse aksjene.",
+          "order": 5
+        },
+        {
+          "id": "prompt_7",
+          "text": "Kan du vise meg en avansert funksjon i Excel som kanskje ikke er så kjent, og som kan hjelpe meg med å forbedre mine ferdigheter? Jeg bruker Excel daglig og ønsker å lære noe nytt og nyttig.",
+          "order": 6
+        },
+        {
+          "id": "prompt_8",
+          "text": "Opprett en tabell med 10 anbefalte aksjer. Legg til en kolonne \"Kommentar\", med en kort forklaring på hvorfor det er fordelaktig å investere i aksjen.\nLegg til ticker-symbol i en ny kolonne\nGår det an å hente inn alltid oppdaterte aksjepriser?",
+          "order": 7
+        }
+      ],
+      "order": 0
+    },
+    {
+      "id": "del_2",
+      "name": "Bøtter",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_9",
+          "text": "Jeg har to bøtter. En på 6 liter og en på 12 liter. Kan jeg bruke disse for å måle 3 liter vann?",
+          "order": 0
+        },
+        {
+          "id": "prompt_10",
+          "text": "Jeg har to bøtter. En på 6 liter og en på 12 liter. Kan jeg bruke disse for å måle 3 liter vann?\nAnalyser problemet. Hvis det ikke går, må du si det.",
+          "order": 1
+        }
+      ],
+      "order": 1
+    },
+    {
+      "id": "del_3",
+      "name": "Tilpassede instruksjoner og minne",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_11",
+          "text": "Svar alltid på norsk og engelsk. Legg ved en vits på slutten",
+          "order": 0
+        },
+        {
+          "id": "prompt_12",
+          "text": "Svarstil\nNorsk som standard, tekniske termer på engelsk.\nTone: profesjonell, men vennlig.\nKort og konsist først, detaljer kun hvis jeg ber om det.\nOm meg\nInstruktør/konsulent: jobber med Excel, Power BI og Copilot.\nGod i Excel: bruk avanserte funksjoner, ikke overforklar grunnleggende.\nForetrekker struktur (punkter, overskrifter).\nFormat\nStart med kort svar → spør om jeg vil ha detaljer.\nTekst: gi disposisjon før full tekst.",
+          "order": 1
+        },
+        {
+          "id": "prompt_13",
+          "text": "Jeg har akkurat flyttet til Tromsø. Har du noen gode turtips?",
+          "order": 2
+        }
+      ],
+      "order": 2
+    },
+    {
+      "id": "del_4",
+      "name": "Epost-prompt",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_14",
+          "text": "Skriv om hvorfor vi bør bruke Microsoft Dynamics",
+          "order": 0
+        },
+        {
+          "id": "prompt_15",
+          "text": "Jeg opplever en ineffektiv salgsprosess med mye unødvendig manuelt arbeid. 75 % av selgerne rapporterer at de bruker minst halvparten av dagen på å legge inn samme informasjon på forskjellige steder. I tillegg har vi utfordringer med synlighet og kontroll over lagerbeholdningen.\nSkriv om hvorfor vi bør ta i bruk Microsoft Dynamics for å løse disse og andre potensielle problemer.",
+          "order": 1
+        },
+        {
+          "id": "prompt_16",
+          "text": "Du er salgssjef hos Virksomheten AS og opplever at vi har en lite effektiv salgsprosess med mye unødvendig manuelt arbeid. 75% av selgere melder at de bruker minimum halvparten av dagen på å registrere den samme informasjonen ulike steder. I tillegg har vi utfordringer med oversikt og kontroll over lagerbeholdningen.\nSkriv en e-post til sjefen din, Kari Nordmann, om hvorfor vi bør ta i bruk Microsoft Dynamics for å løse disse og andre potensielle problemer. E-posten skal inneholde en \"for lang, leste ikke\" seksjon, bakgrunn for hvorfor vi bør det i bruk, statistikk-seksjon, og avslutte med en seksjon dedikert til å takke salgsavdelingen for utmerket innsats til tross for ineffektive systemer.\nBruk klart og kortfattet språk og skriv i en selvsikker, men vennlig tone.",
+          "order": 2
+        }
+      ],
+      "order": 3
+    },
+    {
+      "id": "del_5",
+      "name": "Foreslå 10 titler",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_17",
+          "text": "Foreslå 10 titler til en bloggartikkel om fordeler med xoppslag fremfor finn.rad i Excel. Artikkelen er rettet mot personer som er kjent med Excel, men som ikke kjenner forskjellen mellom de to funksjonene.",
+          "order": 0
+        },
+        {
+          "id": "prompt_18",
+          "text": "Hvilken tittel mener du er mest fengende og overbevisende?",
+          "order": 1
+        },
+        {
+          "id": "prompt_19",
+          "text": "Lag en disposisjon med overskrifter på ulike nivåer for den tittelen.",
+          "order": 2
+        }
+      ],
+      "order": 4
+    },
+    {
+      "id": "del_6",
+      "name": "Forbedre tekst",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_20",
+          "text": "Rett opp skrivefeil: Oslo er en by full av liv og kutlur, med mange spennende aktiviteter å utforske. På en solrik dag kan man nyte en spasertur lang fjorden eller besøke en av byens mange museer. Uansett du velger å gjøre, er det alltid noe nytt og interresant å oppdage i denne vakre hoved staden.",
+          "order": 0
+        },
+        {
+          "id": "prompt_21",
+          "text": "Marker alle skrivefeil: Oslo er en by full av liv og kutlur, med mange spennende aktiviteter å utforske. På en solrik dag kan man nyte en spasertur lang fjorden eller besøke en av byens mange museer. Uansett du velger å gjøre, er det alltid noe nytt og interresant å oppdage i denne vakre hoved staden.",
+          "order": 1
+        },
+        {
+          "id": "prompt_22",
+          "text": "Legg til noen flere fakta",
+          "order": 2
+        },
+        {
+          "id": "prompt_23",
+          "text": "Oversett teksten til engelsk og tysk",
+          "order": 3
+        },
+        {
+          "id": "prompt_24",
+          "text": "Skriv teksten på nynorsk",
+          "order": 4
+        },
+        {
+          "id": "prompt_25",
+          "text": "Lag et dikt av teksten",
+          "order": 5
+        },
+        {
+          "id": "prompt_26",
+          "text": "Lag en sang av teksten. Gi meg også akkorder",
+          "order": 6
+        }
+      ],
+      "order": 5
+    },
+    {
+      "id": "del_7",
+      "name": "Analyse og logikk",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_27",
+          "text": "Jeg har 10 utviklere med ulikt antall års erfaring som programmerer. Disse skal fordeles i 3 team. Hvert team skal ha så jevnt antall års samlet erfaring som mulig. Under ser du oversikt over utviklere og antall år erfaring. Lag forslag til 3 team for meg.\nUtvikler;Erfaring\nAnsatt 1;3\nAnsatt 2;5\nAnsatt 3;8\nAnsatt 4;2\nAnsatt 5;7\nAnsatt 6;5\nAnsatt 7;6\nAnsatt 8;1\nAnsatt 9;8\nAnsatt 10;11",
+          "order": 0
+        },
+        {
+          "id": "prompt_28",
+          "text": "Under er tabell som viser produkter vi selger om sommeren og omsetning per år. Det er også en kolonne med som beskriver værforhold gjeldende år. Været er basert på en skal fra 1 til 10, der 10 er mye sol og bra vær og 1 er mye regn og dårlig vær. Været påvirker salget for de enkelte produktene. Sommeren 2025 er det varslet veldig bra vær, og vi anslår at indikatoren vil være 9. Lag et estimat for hva omsetningen vil være per produkt for 2025 basert på tidligere omsetning og væreforhold. Forklar detaljert hvordan du kom frem til resultatet.\nProduktnavn;År;Omsetning;Værforhold\nParaply;2020;203300;3\nParaply;2021;142000;5\nParaply;2023;240500;1\nParaply;2024;58500;7\nDykkemaske med snorkel;2020;89200;3\nDykkemaske med snorkel;2021;153000;5\nDykkemaske med snorkel;2023;32000;1\nDykkemaske med snorkel;2024;198900;7\nSolkrem;2020;45400;3\nSolkrem;2021;78300;5\nSolkrem;2023;28500;1\nSolkrem;2024;93200;7\nStrandparasol;2020;28400;3\nStrandparasol;2021;62100;5\nStrandparasol;2023;15300;1\nStrandparasol;2024;110400;7",
+          "order": 1
+        }
+      ],
+      "order": 6
+    },
+    {
+      "id": "del_8",
+      "name": "Forklar som jeg er 5",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_29",
+          "text": "Skriv to avsnitt om teknologien i kvantedatamaskiner.",
+          "order": 0
+        },
+        {
+          "id": "prompt_30",
+          "text": "Forklar det som om jeg er fem år.",
+          "order": 1
+        }
+      ],
+      "order": 7
+    },
+    {
+      "id": "del_9",
+      "name": "Excel - tilbakemeldinger",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_31",
+          "text": "Oppsummer kort tilbakemeldinger for hvert kurs",
+          "order": 0
+        },
+        {
+          "id": "prompt_32",
+          "text": "Oppsummer med tre punkter hva som er positivt i tilbakemeldinger",
+          "order": 1
+        },
+        {
+          "id": "prompt_33",
+          "text": "Oppsummer hva kundene trekker ut som negativt i tilbakemeldinger",
+          "order": 2
+        },
+        {
+          "id": "prompt_34",
+          "text": "Hvilke kurs ble vurdert som best?",
+          "order": 3
+        },
+        {
+          "id": "prompt_35",
+          "text": "Hvilke instruktører ble vurdert best?",
+          "order": 4
+        },
+        {
+          "id": "prompt_36",
+          "text": "Hva kan instruktørene bli bedre på? Skriv noen punkter på hver person",
+          "order": 5
+        },
+        {
+          "id": "prompt_37",
+          "text": "Har noen deltatt på flere kurs?",
+          "order": 6
+        },
+        {
+          "id": "prompt_38",
+          "text": "Oppsummer kort tilbakemeldinger for hvert kurs",
+          "order": 7
+        },
+        {
+          "id": "prompt_39",
+          "text": "Oppsummer med tre punkter hva som er positivt i tilbakemeldinger",
+          "order": 8
+        },
+        {
+          "id": "prompt_40",
+          "text": "Oppsummer hva kundene trekker ut som negativt i tilbakemeldinger",
+          "order": 9
+        },
+        {
+          "id": "prompt_41",
+          "text": "Hvilke kurs ble vurdert som best?",
+          "order": 10
+        },
+        {
+          "id": "prompt_42",
+          "text": "Hvilke instruktører ble vurdert best?",
+          "order": 11
+        },
+        {
+          "id": "prompt_43",
+          "text": "Hva kan instruktørene bli bedre på? Skriv noen punkter på hver person",
+          "order": 12
+        },
+        {
+          "id": "prompt_44",
+          "text": "Har noen deltakt på flere kurs?",
+          "order": 13
+        },
+        {
+          "id": "prompt_45",
+          "text": "Oppsummer kort tilbakemeldinger for hvert kurs",
+          "order": 14
+        },
+        {
+          "id": "prompt_46",
+          "text": "Oppsummer med tre punkter hva som er positivt i tilbakemeldingene",
+          "order": 15
+        },
+        {
+          "id": "prompt_47",
+          "text": "Oppsummer hva kundene trekker ut som negativt i tilbakemeldingene",
+          "order": 16
+        },
+        {
+          "id": "prompt_48",
+          "text": "Hvilket kurs ble vurdert som best?",
+          "order": 17
+        },
+        {
+          "id": "prompt_49",
+          "text": "Hvilke instruktører ble vurdert best?",
+          "order": 18
+        },
+        {
+          "id": "prompt_50",
+          "text": "Hva kan instruktørene bli bedre på? Skriv tre punkter på hver person",
+          "order": 19
+        },
+        {
+          "id": "prompt_51",
+          "text": "Er det noen kurs som ikke gikk så bra? Forklar",
+          "order": 20
+        },
+        {
+          "id": "prompt_52",
+          "text": "Vis et linjediagram med tilfredshet over tid, måned for måned",
+          "order": 21
+        }
+      ],
+      "order": 8
+    },
+    {
+      "id": "del_10",
+      "name": "Excel - sykkeltrafikk",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_53",
+          "text": "Analyser dataene. Er det noen sammenheng mellom sykkeltrafikk og vær?",
+          "order": 0
+        },
+        {
+          "id": "prompt_54",
+          "text": "Er det noen sammenheng mellom sykkeltrafikk og vær?\nGi meg konkrete eksempler",
+          "order": 1
+        },
+        {
+          "id": "prompt_55",
+          "text": "Analyser dataene. Er det noen sammenheng mellom sykkeltrafikk og vær?",
+          "order": 2
+        },
+        {
+          "id": "prompt_56",
+          "text": "Er det noen sammenheng mellom sykkeltrafikk og vær?\nSvar enkelt og gi meg konkrete eksempler",
+          "order": 3
+        },
+        {
+          "id": "prompt_57",
+          "text": "Analyser dataene. Er det noen sammenheng mellom sykkeltrafikk og vær?",
+          "order": 4
+        },
+        {
+          "id": "prompt_58",
+          "text": "Er det noen sammenheng mellom sykkeltrafikk og vær?\nSvar enkelt og gi meg konkrete eksempler",
+          "order": 5
+        }
+      ],
+      "order": 9
+    },
+    {
+      "id": "del_11",
+      "name": "Vise forskjell Arbeid/nett",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_59",
+          "text": "Er HR-trendene i USA for september 2023 annerledes enn HR-trendene i Tyskland for september 2023?",
+          "order": 0
+        }
+      ],
+      "order": 10
+    },
+    {
+      "id": "del_12",
+      "name": "Finne møter",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_60",
+          "text": "Har jeg noen møter denne uken?",
+          "order": 0
+        },
+        {
+          "id": "prompt_61",
+          "text": "Fortell mer om det første møtet",
+          "order": 1
+        },
+        {
+          "id": "prompt_62",
+          "text": "Er det noen relevante filer for dette møtet?",
+          "order": 2
+        }
+      ],
+      "order": 11
+    },
+    {
+      "id": "del_13",
+      "name": "Finne filer",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_63",
+          "text": "Lag en liste over filer relatert til SkyExplorer 100 Mini",
+          "order": 0
+        },
+        {
+          "id": "prompt_64",
+          "text": "Skriv et kort sammendrag om SkyExplorer 100 Mini.\nDet skal sendes til en potensiell ny kunde, bruk uformelt og informativt språk.",
+          "order": 1
+        },
+        {
+          "id": "prompt_65",
+          "text": "Skriv et kort sammendrag om \"SkyExplorer 100 Mini\". Det skal sendes til en potensiell ny kunde, bruk uformelt og informativt språk. Skriv den samme artikkelen på norsk, engelsk og tysk.",
+          "order": 2
+        }
+      ],
+      "order": 12
+    },
+    {
+      "id": "del_14",
+      "name": "Målgruppe",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_66",
+          "text": "Fil: Gruve AS.docx\nTilpass denne teksten slik at den kan brukes i et selgende innlegg på LinkedIn.",
+          "order": 0
+        },
+        {
+          "id": "prompt_67",
+          "text": "Lag en versjon som skal sendes som nyhetsbrev internt i bedriften",
+          "order": 1
+        },
+        {
+          "id": "prompt_68",
+          "text": "Lag en versjon til investorer",
+          "order": 2
+        },
+        {
+          "id": "prompt_69",
+          "text": "Lag en kort versjon til barn",
+          "order": 3
+        },
+        {
+          "id": "prompt_70",
+          "text": "Lag en kort versjon som sendes til ingeniører som er interessert i det tekniske",
+          "order": 4
+        }
+      ],
+      "order": 13
+    },
+    {
+      "id": "del_15",
+      "name": "Sette sammen filer",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_71",
+          "text": "Lag en oversikt, for de fem første appene, med appnavn, beskrivelse, nøkkelfunksjoner og brukstilfelle, basert på filen M365 Copilot - Detailed overview.docx. Trekk inn nøkkelfunksjoner fra Microsoft 365 E5 - Apper - Key features.docx. Appene skal være oppført i alfabetisk rekkefølge.\nBruk følgende struktur:\nAppnavn (Overskrift 1)\n<Beskrivelsen>\nNøkkelfunksjoner (Overskrift 2)\n<nøkkelfunksjonene> (i en liste)\nBrukstilfeller (Overskrift 2)\n<brukstilfellene> (som normal tekst)",
+          "order": 0
+        }
+      ],
+      "order": 14
+    },
+    {
+      "id": "del_16",
+      "name": "Sammenligne CV",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_72",
+          "text": "Mappe: Sammenligne - CV\nITW:\nJeg skal nå laste opp noen dokumenter. Svar kun OK for hvert dokument.",
+          "order": 0
+        },
+        {
+          "id": "prompt_73",
+          "text": "Lag en tabell med følgende detaljer - navn, utdanning, ferdigheter og erfaring. Inkluder informasjon som er relevant for en stilling som drone-utvikler, ta også med all relevant erfaring for hver enkelt person. Sorter tabellen i synkende rekkefølge basert på antall års erfaring.",
+          "order": 1
+        },
+        {
+          "id": "prompt_74",
+          "text": "Skriv 5 punkter om hva som kjennetegner en god drone-utvikler",
+          "order": 2
+        },
+        {
+          "id": "prompt_75",
+          "text": "Vurder kandidatene ut ifra de fem punktene",
+          "order": 3
+        },
+        {
+          "id": "prompt_76",
+          "text": "Lag en liste over kandidatene i prioritert rekkefølge etter hvem som er best kvalifisert",
+          "order": 4
+        },
+        {
+          "id": "prompt_77",
+          "text": "Legg til noen stikkord som begrunner prioriteringen",
+          "order": 5
+        },
+        {
+          "id": "prompt_78",
+          "text": "Nå skal jeg intervjue disse kandidatene. Lag et komplett sett med spørsmål jeg kan bruke",
+          "order": 6
+        }
+      ],
+      "order": 15
+    },
+    {
+      "id": "del_17",
+      "name": "Frakt",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_79",
+          "text": "Vi trenger frakt av paller på 500 kg. 4 stk fra Oslo til Trondheim, og 2 stk fra Oslo til Stavanger.\nSammenlign tilbudene.",
+          "order": 0
+        },
+        {
+          "id": "prompt_80",
+          "text": "Vis hvordan du går frem for å beregne",
+          "order": 1
+        },
+        {
+          "id": "prompt_81",
+          "text": "Det er dyrbar last på pallene og det er viktig for oss at den kommer trygt frem. Hvem vil du anbefale?",
+          "order": 2
+        },
+        {
+          "id": "prompt_82",
+          "text": "Miljø er viktig for oss. Hvem bør vi velge?",
+          "order": 3
+        },
+        {
+          "id": "prompt_83",
+          "text": "Hva er konsekvensene om jeg velger det ene eller andre?",
+          "order": 4
+        }
+      ],
+      "order": 16
+    },
+    {
+      "id": "del_18",
+      "name": "Mal Kontor Design",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_84",
+          "text": "Filer: Om Kontor Design As.docx, Produktliste.xlsx, Tilbudsmal.docx\nVårt firma Kontor Design skal lage tilbud til kunden «Bovo Konsult».\nBruk Tilbudsmal for å lage et tilbud.\nAlle steder i malen der tekst er pakket inn med hakeparentes finner du instruksjoner for hva du skal gjøre videre.\nTonen i teksten skal være lystig, men profesjonell.\nHent ut produkter til aktuelle rom fra Produktliste. Bruk kun produkter fra produktlisten.\nKunden ønsker eksklusive, dynamiske, funksjonelle og moderne kontorlokaler.\nDe har 3 rom vi skal sette opp: Felles kontorlandskap på 100 kvm med plass til 40 stk. Et stort møterom med plass til 14 stk på 35 kvm. Et lite møterom med plass til 6 stk på 15 kvm.\nVis svaret her",
+          "order": 0
+        },
+        {
+          "id": "prompt_85",
+          "text": "Filer: Om Kontor Design As.docx, Produktliste.xlsx, Tilbudsmal.docx\nVårt firma Om Kontor Design AS.docx skal lage tilbud til kunden «Bovo Konsult».\nBruk Tilbudsmal.docx for å lage et tilbud.\nAlle steder i malen der tekst er pakket inn med hakeparentes finner du instruksjoner for hva du skal gjøre videre.\nTonen i teksten skal være lystig, men profesjonell.\nHent ut produkter til aktuelle rom fra Produktliste. Bruk kun produkter fra produktlisten.\nKunden ønsker eksklusive, dynamiske, funksjonelle og moderne kontorlokaler.\nDe har 3 rom vi skal sette opp: Felles kontorlandskap på 100 kvm med plass til 40 stk. Et stort møterom med plass til 14 stk på 35 kvm. Et lite møterom med plass til 6 stk på 15 kvm.",
+          "order": 1
+        }
+      ],
+      "order": 17
+    },
+    {
+      "id": "del_19",
+      "name": "Mal (brukt i Outlook)",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_86",
+          "text": "Filer: Om Kontor Design As.docx, Produktliste.xlsx, Tilbudsmal.docx\nVårt firma Kontor Design AS skal lage tilbud til denne kunden.\nBruk Tilbudsmal.docx for å lage et tilbud.\nAlle steder i malen der tekst er pakket inn med hakeparentes finner du instruksjoner for hva du skal gjøre videre.\nTonen i teksten skal være lystig, men profesjonell.\nHent ut produkter til aktuelle rom fra Produktliste.xlsx. Bruk kun produkter fra produktlisten.",
+          "order": 0
+        }
+      ],
+      "order": 18
+    },
+    {
+      "id": "del_20",
+      "name": "Mail fra kunde",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_87",
+          "text": "Hei Kontor Design!\nVi i Bovo Konsult er i ferd med å oppgradere kontorlokalene våre og trenger et tilbud fra dere på jobben. Vi har hørt mye bra om dere og tror dere kan gjøre en god jobb for oss.\nSå vi har tre rom vi trenger hjelp med. Først har vi et felles kontorlandskap som er 100 kvm stort. Her skal det være plass til 40 personer, og hver plass må ha en dockingstasjon. Vi trenger også nytt gulvteppe her. Det er viktig at dette rommet blir funksjonelt og moderne, og at det gir en dynamisk arbeidsplass for våre ansatte.\nSå har vi et stort møterom som er 35 kvm og skal ha plass til 14 personer. Dette rommet må ha teknisk oppsett for presentasjoner og digitale møter. Dette er viktig for våre møter med kunder og interne team, så alt må fungere bra.\nVi har også et lite møterom som er 15 kvm og skal ha plass til 6 personer. Også her trenger vi teknisk oppsett for presentasjoner og digitale møter. Dette rommet vil bli brukt til mindre møter og samtaler, så det må være komfortabelt og godt utstyrt.\nVi ønsker at kontorlokalene skal være eksklusive, dynamiske, funksjonelle og moderne. Vi ser frem til å motta deres forslag og tilbud på denne jobben.\nVennlig hilsen,\nGeir Nilsen\nBovo Konsult",
+          "order": 0
+        }
+      ],
+      "order": 19
+    },
+    {
+      "id": "del_21",
+      "name": "HR-prosjekt",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_88",
+          "text": "Fil: HR-ansattregister\nUtviklingsavdelingen skal utvikle en mobilapplikasjon som forbedrer kundeservice og engasjement. Applikasjonen skal inkludere funksjoner som live chat, FAQ-seksjon, kundetilbakemeldinger, og en enkel måte for kunder å spore sine bestillinger og forespørsler.\nProsjektet krever disse ressursene:\n- 1 Prosjektleder\n- 2 Kundeserviceeksperter\n- 1 Designer\n- 1 Backend-utvikler\n- 3 Frontend-utviklere\n- 5 Testere\n- 1 Markedsansvarlig\n- 1 Økonomiansvarlig\nOpprett et prosjektteam på 16 personer og sett opp de beste ressursene vi har på rollene definert over.\nTa hensyn til kompetansen og antall år erfaring på ansatte.",
+          "order": 0
+        },
+        {
+          "id": "prompt_89",
+          "text": "Fil: HR-ansattregister\nUtviklingsavdelingen skal utvikle en mobilapplikasjon som forbedrer kundeservice og engasjement. Applikasjonen skal inkludere funksjoner som live chat, FAQ-seksjon, kundetilbakemeldinger, og en enkel måte for kunder å spore sine bestillinger og forespørsler.\nProsjektet krever disse ressursene:\n- 1 Prosjektleder\n- 2 Kundeserviceeksperter\n- 1 Designer\n- 1 Backend-utvikler\n- 3 Frontend-utviklere\n- 5 Testere\n- 1 Markedsansvarlig\n- 1 Økonomiansvarlig\nOpprett et prosjektteam på 16 personer og sett opp de beste ressursene vi har på rollene definert over.\nTa hensyn til kompetansen og antall år erfaring på ansatte.",
+          "order": 1
+        },
+        {
+          "id": "prompt_90",
+          "text": "Fil: HR-ansattregister\nUtviklingsavdelingen skal utvikle en mobilapplikasjon som forbedrer kundeservice og engasjement. Applikasjonen skal inkludere funksjoner som live chat, FAQ-seksjon, kundetilbakemeldinger, og en enkel måte for kunder å spore sine bestillinger og forespørsler.\nProsjektet krever disse ressursene:\n- 1 Prosjektleder\n- 2 Kundeserviceeksperter\n- 1 Designer\n- 1 Backend-utvikler\n- 3 Frontend-utviklere\n- 5 Testere\n- 1 Markedsansvarlig\n- 1 Økonomiansvarlig\nOpprett et prosjektteam på 16 personer og sett opp de beste ressursene vi har på rollene definert over.\nTa hensyn til kompetansen og antall år erfaring på ansatte.",
+          "order": 2
+        }
+      ],
+      "order": 20
+    },
+    {
+      "id": "del_22",
+      "name": "Møtetranskripsjon",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_91",
+          "text": "Fil: Gjennomgang av Places.docx\nHva handlet dette møtet om?",
+          "order": 0
+        },
+        {
+          "id": "prompt_92",
+          "text": "Hvor lenge varte møtet?",
+          "order": 1
+        },
+        {
+          "id": "prompt_93",
+          "text": "Hvem deltok på møtet?",
+          "order": 2
+        },
+        {
+          "id": "prompt_94",
+          "text": "Lag en tabell med oppfølgingsaktiviteter. Kolonner for Tilordnet til, Aktivitet, Frist (hvis det er noen) og Tilordnet av.",
+          "order": 3
+        },
+        {
+          "id": "prompt_95",
+          "text": "Prosentmessig hvor mye pratet hver møtedeltaker på møtet?",
+          "order": 4
+        },
+        {
+          "id": "prompt_96",
+          "text": "Hvem delte skjermen sin under møtet?",
+          "order": 5
+        }
+      ],
+      "order": 21
+    },
+    {
+      "id": "del_23",
+      "name": "Edge",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_97",
+          "text": "https://en.wikipedia.org/wiki/Macroeconomics\nOppsummer hovedpunktene på denne siden.\nStår det noe om AD-AS?\nPDF: Nasjonalbudjettet",
+          "order": 0
+        }
+      ],
+      "order": 22
+    },
+    {
+      "id": "del_24",
+      "name": "Møte",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_98",
+          "text": "Hva handlet dette møtet om?",
+          "order": 0
+        },
+        {
+          "id": "prompt_99",
+          "text": "Hvor lenge varte møtet?",
+          "order": 1
+        },
+        {
+          "id": "prompt_100",
+          "text": "Hvem deltok på møtet?",
+          "order": 2
+        },
+        {
+          "id": "prompt_101",
+          "text": "Lag en tabell med oppfølgingsaktiviteter. Kolonner for Tilordnet til, Aktivitet, Frist (hvis det er noen) og Tilordnet av.",
+          "order": 3
+        },
+        {
+          "id": "prompt_102",
+          "text": "Prosentmessig hvor mye pratet hver møtedeltaker på møtet?",
+          "order": 4
+        },
+        {
+          "id": "prompt_103",
+          "text": "Hvem delte skjermen sin under møtet?",
+          "order": 5
+        }
+      ],
+      "order": 23
+    },
+    {
+      "id": "del_25",
+      "name": "Translate agent",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_104",
+          "text": "Hvis teksten er på norsk, oversett den til engelsk.\nHvis teksten er på engelsk, oversett den til norsk.\nHvis teksten er på et annet språk:\nSvar på norsk\nOppgi hvilket språk det er\nSpør om den skal oversettes til engelsk eller norsk\nOslo er hovedstaden i Norge og landets største by. Den ligger vakkert til innerst i Oslofjorden, omgitt av skog og åser. Byen er kjent for sin blanding av moderne arkitektur og historiske bygninger, samt sitt rike kulturliv med museer, konserter og festivaler. Oslo er også et knutepunkt for utdanning, teknologi og bærekraftig byutvikling.\nLillehammer is a charming town in Norway, best known for hosting the 1994 Winter Olympics. It lies by Lake Mjøsa and offers stunning views of the surrounding mountains. The town is famous for its wooden architecture, ski resorts, and outdoor activities throughout the year. Lillehammer combines rich cultural heritage with a relaxed, welcoming atmosphere.\nBergen je drugi najveći grad u Norveškoj, poznat po svojoj prekrasnoj prirodi i povijesnom naselju Bryggen koje je pod zaštitom UNESCO-a. Grad je okružen planinama i fjordovima, uključujući poznati Sognefjord. Bergen je važan kulturni centar s brojnim muzejima, koncertima i festivalima tijekom cijele godine.",
+          "order": 0
+        }
+      ],
+      "order": 24
+    },
+    {
+      "id": "del_26",
+      "name": "Planlegger",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_105",
+          "text": "Beskriv\nAgenten skal planlegge dagen min.\nSett opp alle oppgaver jeg skriver til deg. Prioriter rekkefølge og definer et mål med oppgaven.\nTa høyde for lunsj kl 11.00 - 11.45 og andre forstyrrelser jeg forteller deg.\nSjekk alltid hva klokka er nå, og planlegg ut i fra det.\nSpør om det du er usikker på.\nKom også med råd til hvordan oppgavene kan løses",
+          "order": 0
+        }
+      ],
+      "order": 25
+    },
+    {
+      "id": "del_27",
+      "name": "Oppgaver",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_106",
+          "text": "- Svare på eposter\n- Delta på webinar kl 14-15\n- Møte med avdeling kl 15.00. Jeg skal holde innlegg om fordelene med tverrfaglige team\n- Forberede medarbeidersamtale. Skal gi feedback til medarbeider som ikke helt trives i rollen sin og derfor ikke presterer som forventet.",
+          "order": 0
+        }
+      ],
+      "order": 26
+    },
+    {
+      "id": "del_28",
+      "name": "Åpne dokument",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_107",
+          "text": "Åpne Gruve AS\nHvilke investeringer skal gjøres fremover?",
+          "order": 0
+        }
+      ],
+      "order": 27
+    },
+    {
+      "id": "del_29",
+      "name": "Nytt dokument",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_108",
+          "text": "Lag en oppsummering på ca. 100 ord om bruk av droner i redningsarbeid. Bruk uformelt språk.",
+          "order": 0
+        },
+        {
+          "id": "prompt_109",
+          "text": "Gjør teksten dobbelt så lang.",
+          "order": 1
+        },
+        {
+          "id": "prompt_110",
+          "text": "Skriv om teksten over i en mer informativ tone.",
+          "order": 2
+        },
+        {
+          "id": "prompt_111",
+          "text": "Lag en engelsk, fransk og tysk oversettelse teksten over.",
+          "order": 3
+        },
+        {
+          "id": "prompt_112",
+          "text": "Endre merket innhold til en punktliste.",
+          "order": 4
+        }
+      ],
+      "order": 28
+    },
+    {
+      "id": "del_30",
+      "name": "Hente fra annet dokument",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_113",
+          "text": "Fil: Tekstforbedring.docx\nForbedre teksten i dokumentet på følgende måter:\nKorriger teksten med tanke på klarhet og presisjon.\nForbedre flyten mellom setninger og avsnitt i den korrigerte teksten.",
+          "order": 0
+        },
+        {
+          "id": "prompt_114",
+          "text": "Legg til noen interessante fakta eller relevante eksempler i teksten for å gjøre den mer engasjerende.\nFormater teksten med overskrifter for å gjøre den mer lesbar og bedre organisert.",
+          "order": 1
+        }
+      ],
+      "order": 29
+    },
+    {
+      "id": "del_31",
+      "name": "Sette sammen dokumenter",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_115",
+          "text": "Lag en oversikt, for de fem første appene, med appnavn, beskrivelse, nøkkelfunksjoner og brukstilfelle, basert på filen M365 Copilot - Detailed overview.docx. Trekk inn nøkkelfunksjoner fra Microsoft 365 E5 - Apper - Key features.docx. Appene skal være oppført i alfabetisk rekkefølge.\nBruk følgende struktur:\nAppnavn (Overskrift 1)\n<Beskrivelsen>\nNøkkelfunksjoner (Overskrift 2)\n<nøkkelfunksjonene> (i en liste)\nBrukstilfeller (Overskrift 2)\n<brukstilfellene> (som normal tekst)",
+          "order": 0
+        }
+      ],
+      "order": 30
+    },
+    {
+      "id": "del_32",
+      "name": "Mal enkel",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_116",
+          "text": "Skriv en tekst basert på denne malen mal_enkel.docx om temaet 'Droner til hobbyfotografering'. Malen inneholder instruksjoner omsluttet av hakeparentes som du skal utføre.",
+          "order": 0
+        }
+      ],
+      "order": 31
+    },
+    {
+      "id": "del_33",
+      "name": "Bilder",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_117",
+          "text": "Finn et bilde av en droneoperatør.\nFinn et merkebilde av en droneoperatør\nLag et bilde av en drone som flyr over en ødelagt bygning.",
+          "order": 0
+        }
+      ],
+      "order": 32
+    },
+    {
+      "id": "del_34",
+      "name": "Ny pres uten mal",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_118",
+          "text": "Lag en presentasjon om forskjellene mellom å starte dagen med kaffe vs te. Fokuser på tilberedningstid, helsefordeler, miljøpåvirkning og kostnad.",
+          "order": 0
+        },
+        {
+          "id": "prompt_119",
+          "text": "Legg til et lysbilde om de største produksjonslandene.",
+          "order": 1
+        }
+      ],
+      "order": 33
+    },
+    {
+      "id": "del_35",
+      "name": "Ny pres med mal",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_120",
+          "text": "Fil: Sky Explorer 100 mini\nLag presentasjon av filen Sky Explorer Mini 100",
+          "order": 0
+        },
+        {
+          "id": "prompt_121",
+          "text": "Legg til et bilde av en app på dette lysbildet.",
+          "order": 1
+        },
+        {
+          "id": "prompt_122",
+          "text": "Gi meg spesifikke eksempler på hvordan jeg kan forbedre presentasjonen for å selge dronen",
+          "order": 2
+        },
+        {
+          "id": "prompt_123",
+          "text": "Oppsummer denne presentasjonen",
+          "order": 3
+        },
+        {
+          "id": "prompt_124",
+          "text": "Hva er de viktigste funksjonene til dronen?",
+          "order": 4
+        },
+        {
+          "id": "prompt_125",
+          "text": "Hvor lang flytid har dronen?",
+          "order": 5
+        }
+      ],
+      "order": 34
+    },
+    {
+      "id": "del_36",
+      "name": "Åpne presentasjon",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_126",
+          "text": "Fil: Fremtidige Trender og Innovasjoner i Datasikkerhet og Overvåkning\nOppsummer denne presentasjonen",
+          "order": 0
+        }
+      ],
+      "order": 35
+    },
+    {
+      "id": "del_37",
+      "name": "Sidepanel",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_127",
+          "text": "Finn tid til et møte med Mathias og Snorre. Møtet må være etter kl 12.",
+          "order": 0
+        },
+        {
+          "id": "prompt_128",
+          "text": "Jeg må finne igjen kvitteringer fra hotellopphold i Stavanger",
+          "order": 1
+        }
+      ],
+      "order": 36
+    },
+    {
+      "id": "del_38",
+      "name": "Svar på epost",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_129",
+          "text": "Svar på denne eposten og trekk inn elementer fra Møtereferat - Diskusjon om SkyExplorer 100 Mini.docx",
+          "order": 0
+        }
+      ],
+      "order": 37
+    },
+    {
+      "id": "del_39",
+      "name": "Klargjøring av data",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_130",
+          "text": "Hvilke avdelinger har fravær på grunn av sykdom?",
+          "order": 0
+        },
+        {
+          "id": "prompt_131",
+          "text": "Hvilken person har høyest fravær på grunn av sykdom?",
+          "order": 1
+        },
+        {
+          "id": "prompt_132",
+          "text": "Hvilken avdeling har den høyeste kostnaden for fravær?",
+          "order": 2
+        },
+        {
+          "id": "prompt_133",
+          "text": "Hvilken fraværsgrunn hadde høyeste kostnad?",
+          "order": 3
+        },
+        {
+          "id": "prompt_134",
+          "text": "Legg til kolonne varighet",
+          "order": 4
+        },
+        {
+          "id": "prompt_135",
+          "text": "Opprett kolonne varighet av fraværet. Utelat lørdager og søndager",
+          "order": 5
+        },
+        {
+          "id": "prompt_136",
+          "text": "Visualiser avdelinger med lengst varighet for fravær",
+          "order": 6
+        },
+        {
+          "id": "prompt_137",
+          "text": "Formater hele rad hvis kolonne E inneholder \"Sykdom\"",
+          "order": 7
+        },
+        {
+          "id": "prompt_138",
+          "text": "Legg til riktig by fra arket AvdelingBy",
+          "order": 8
+        },
+        {
+          "id": "prompt_139",
+          "text": "Opprett kolonne varighet av fraværet. Utelat lørdager og søndager",
+          "order": 9
+        },
+        {
+          "id": "prompt_140",
+          "text": "Opprett kolonne Måned, Kvartal og År basert på kolonne A. Måned skal være skrevet med tekst for eksempel Januar. Kvartal skal være slik: Kv 1",
+          "order": 10
+        },
+        {
+          "id": "prompt_141",
+          "text": "Opprett kolonne Ukedag og Ukenr basert på kolonne A. Ukedag skal ha stor forbokstav.",
+          "order": 11
+        },
+        {
+          "id": "prompt_142",
+          "text": "Hent kolonne By fra arket AvdelingBy basert på kolonne Avdeling i denne tabellen.",
+          "order": 12
+        },
+        {
+          "id": "prompt_143",
+          "text": "Formater rader med gult hvis kostnad er større enn 45000",
+          "order": 13
+        },
+        {
+          "id": "prompt_144",
+          "text": "Uthev tre største kostnad",
+          "order": 14
+        },
+        {
+          "id": "prompt_145",
+          "text": "Formater kolonne A med grønn farge hvis noen av disse datoene er lørdag eller søndag",
+          "order": 15
+        },
+        {
+          "id": "prompt_146",
+          "text": "Sorter data etter kolonne Avdeling",
+          "order": 16
+        },
+        {
+          "id": "prompt_147",
+          "text": "Filtrer data slik jeg ser kun de som var på reiser i Forhandler avdeling",
+          "order": 17
+        },
+        {
+          "id": "prompt_148",
+          "text": "Legg til total rad og vis summen på Kostnad og antall på Navn",
+          "order": 18
+        },
+        {
+          "id": "prompt_149",
+          "text": "Ta bort Total rad",
+          "order": 19
+        },
+        {
+          "id": "prompt_150",
+          "text": "Ta bort filter fra alle kolonner",
+          "order": 20
+        },
+        {
+          "id": "prompt_151",
+          "text": "Hvilke avdelinger har fravær på grunn av sykdom?",
+          "order": 21
+        },
+        {
+          "id": "prompt_152",
+          "text": "Hvilken person har høyest fravær på grunn av sykdom?",
+          "order": 22
+        },
+        {
+          "id": "prompt_153",
+          "text": "Hvilken avdeling har den høyeste kostnaden for fravær?",
+          "order": 23
+        },
+        {
+          "id": "prompt_154",
+          "text": "Hvilken fraværsgrunn hadde høyeste kostnad?",
+          "order": 24
+        },
+        {
+          "id": "prompt_155",
+          "text": "Visualiser avdelinger med lengst varighet for fravær",
+          "order": 25
+        }
+      ],
+      "order": 38
+    },
+    {
+      "id": "del_40",
+      "name": "Faktura",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_156",
+          "text": "Marker elementer som forfaller neste uke",
+          "order": 0
+        },
+        {
+          "id": "prompt_157",
+          "text": "Opprett kolonne Status med betalt eller ubetalt",
+          "order": 1
+        },
+        {
+          "id": "prompt_158",
+          "text": "Formater raden med rødt for ubetalte faktura",
+          "order": 2
+        },
+        {
+          "id": "prompt_159",
+          "text": "Marker elementer som forfaller denne uken",
+          "order": 3
+        },
+        {
+          "id": "prompt_160",
+          "text": "Opprett kolonne Status, med \"Betalt\" hvis forfallsdato har passert",
+          "order": 4
+        },
+        {
+          "id": "prompt_161",
+          "text": "Formater raden med rødt for ubetalte faktura",
+          "order": 5
+        }
+      ],
+      "order": 39
+    },
+    {
+      "id": "del_41",
+      "name": "Salg",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_162",
+          "text": "Opprett et linjediagram som viser salgsveksten i 2023 for de ulike produktene",
+          "order": 0
+        },
+        {
+          "id": "prompt_163",
+          "text": "Hvilket produkt solgte mest i Asia?",
+          "order": 1
+        },
+        {
+          "id": "prompt_164",
+          "text": "Hvor mange bukser solgte vi i september i år?",
+          "order": 2
+        },
+        {
+          "id": "prompt_165",
+          "text": "Hva var de tre største regionene for totalt salg i første kvartal i år?",
+          "order": 3
+        },
+        {
+          "id": "prompt_166",
+          "text": "Opprett kolonne År og Kvartal fra kolonne Dato. Innhold i kolonne Kvartal skal se slik ut: Kv 1",
+          "order": 4
+        },
+        {
+          "id": "prompt_167",
+          "text": "Opprett kolonne År og Kvartal fra kolonne Fra-dato. Innhold i kolonne Kvartal skal se slik ut: Kv 1",
+          "order": 5
+        },
+        {
+          "id": "prompt_168",
+          "text": "Lag et linjediagram som viser Beløp per måned. Legg år til forklaring.",
+          "order": 6
+        },
+        {
+          "id": "prompt_169",
+          "text": "Opprett stablet stolpediagram som viser summen av Beløp per Produkt for hver Region",
+          "order": 7
+        },
+        {
+          "id": "prompt_170",
+          "text": "Visualiser kolonne produkt som ordsky",
+          "order": 8
+        },
+        {
+          "id": "prompt_171",
+          "text": "Opprett et linjediagram som viser salgsveksten i 2023 for de ulike produktene",
+          "order": 9
+        },
+        {
+          "id": "prompt_172",
+          "text": "Lag et Excel-diagram som viser Beløp over tid",
+          "order": 10
+        },
+        {
+          "id": "prompt_173",
+          "text": "Hvilket produkt solgte mest i Asia?",
+          "order": 11
+        },
+        {
+          "id": "prompt_174",
+          "text": "Hvor mange bukser solgte vi i september i år?",
+          "order": 12
+        },
+        {
+          "id": "prompt_175",
+          "text": "Hva var de tre største regionene for totalt salg i første kvartal i år?",
+          "order": 13
+        },
+        {
+          "id": "prompt_176",
+          "text": "Opprett kolonne År og Kvartal fra kolonne Dato. Innhold i kolonne Kvartal skal se slik ut: Kv 1",
+          "order": 14
+        },
+        {
+          "id": "prompt_177",
+          "text": "Opprett kolonne År og Kvartal fra kolonne Fra-dato. Innhold i kolonne Kvartal skal se slik ut: Kv 1",
+          "order": 15
+        },
+        {
+          "id": "prompt_178",
+          "text": "Lag et linjediagram som viser Beløp per måned. Legg år til forklaring.",
+          "order": 16
+        },
+        {
+          "id": "prompt_179",
+          "text": "Opprett stablet stolpediagram som viser summen av Beløp per Produkt for hver Region",
+          "order": 17
+        },
+        {
+          "id": "prompt_180",
+          "text": "Visualiser kolonne produkt som ordsky",
+          "order": 18
+        }
+      ],
+      "order": 40
+    },
+    {
+      "id": "del_42",
+      "name": "Få mer kompetanse",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_181",
+          "text": "Hva er en tabell i Excel?\nKan du vise meg en avansert funksjon i Excel som kanskje ikke er så kjent, og som kan hjelpe meg med å forbedre mine ferdigheter? Jeg bruker Excel daglig og ønsker å lære noe nytt og nyttig.\nHva er hurtigtast for å lime inn verdier\nJeg har hørt om en funksjon som heter Xoppslag. Hva gjør den og hvorfor bør jeg bruke den?\nHvordan setter jeg inn et diagram?\nHver uke henter jeg en Excel-fil fra regnskapssystemet. Det tar mye tid å rydde denne og lage Pivottabeller. Hvordan kan dette gjøres lettere?",
+          "order": 0
+        }
+      ],
+      "order": 41
+    },
+    {
+      "id": "del_43",
+      "name": "Avansert analyse",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_182",
+          "text": "Start avansert analyse",
+          "order": 0
+        }
+      ],
+      "order": 42
+    },
+    {
+      "id": "del_44",
+      "name": "VBA og Office script",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_183",
+          "text": "Lag en Excel-makro som erstatter feil i funksjoner med tom celle.\nLag et Office-script som runder av alle markerte tall til nærmeste 1000\nRund av alle markerte tall til nærmeste 1000\nLag et VBA-script som lager en klikkbar innholdsfortegnelse i et nytt ark. Den skal inneholde oversikt over alle andre ark. Legg arket først. Når scriptet kjører, sjekk om det allerede finnes en innholdsfortegnelse. Hvis det gjør det, oppdater den.",
+          "order": 0
+        }
+      ],
+      "order": 43
+    },
+    {
+      "id": "del_45",
+      "name": "Sidepanel i Outlook",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_184",
+          "text": "Frakt av navsys:\nRegn ut hva det vil koste med disse tilbudene og skriv et svar til Geir\nLegg til Norex og Fraktemesteren",
+          "order": 0
+        },
+        {
+          "id": "prompt_185",
+          "text": "Prosjekt Kompass:\nHva trenger de min mening på?",
+          "order": 1
+        },
+        {
+          "id": "prompt_186",
+          "text": "Finn svar i prosjektplanen der den sier noe om de uklare punktene. Skriv dette som et svar",
+          "order": 2
+        }
+      ],
+      "order": 44
+    },
+    {
+      "id": "del_46",
+      "name": "Mat",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_187",
+          "text": "Jeg har følgende ingredienser. Hva kan jeg lage?\n- Tomater\n- Brød\n- Pasta\n- Ris\n- Olivenolje\n- Appelsinjuice\n- Kyllingkjøttdeig\n- Ingefær\n- Smør\n- Karbonadedeig\n- Paprika\n- Gulrøtter\n- Parmesan\n- Squash\n- Soyasaus\n- Hvitløk",
+          "order": 0
+        }
+      ],
+      "order": 45
+    },
+    {
+      "id": "del_47",
+      "name": "Markdown",
+      "tags": [],
+      "resources": [],
+      "prompts": [
+        {
+          "id": "prompt_188",
+          "text": "# Oppgave\nSkriv en kort tekst ulike harddisk-typer.\n## Krav\n- Bruk enkle ord\n- Maks 5 setninger\n- Gi ett hverdags-eksempel på begge\n## Format\nBruk punktliste og avslutt med en kort oppsummering.",
+          "order": 0
+        },
+        {
+          "id": "prompt_189",
+          "text": "# Oppgave\nSkriv en lengre forklaring på forskjellen mellom RAM og SSD.\n## Krav\n- Bruk faguttrykk\n- Minimum tre avsnitt\n## Format\nEtt avsnitt",
+          "order": 1
+        },
+        {
+          "id": "prompt_190",
+          "text": "# Oppgave\nSkriv et lite dikt om datamaskiner\n## Krav\n- Fire linjer\n- Det må rime\n## Innhold som skal med\n- Noe om KI",
+          "order": 2
+        },
+        {
+          "id": "prompt_191",
+          "text": "# Oppgave\nGi noen råd om hvordan brukeren kan lære om datalagring\n## Krav\n- Det må være minst to tips\n- Anbefal kun anerkjente steder\n## Tone og stil\n- Uformell og vennlig",
+          "order": 3
+        },
+        {
+          "id": "prompt_192",
+          "text": "Formål Skriv dette Resultat\nOverskrift 1 # Tittel # Tittel\nOverskrift 2 ## Undertittel ## Undertittel\nFet tekst **fet** fet\nKursiv *kursiv* kursiv\nPunktliste - Punkt eller * Punkt – Punkt\nNummerert liste 1. Første 1. Første\nKodeblokk ```kode``` kode (monospace-stil)\nLenke [tekst](url) tekst\nBilde ![alt](bildeurl) Viser bilde",
+          "order": 4
+        },
+        {
+          "id": "prompt_193",
+          "text": "# Oppgave\nSkriv en e-post til sjefen Kari Nordmann om hvorfor Virksomheten AS bør ta i bruk Microsoft Dynamics for å løse utfordringer i salgsprosessen.\n## Rolle\nDu er salgssjef i Virksomheten AS.\n## Kontekst\n- Dagens salgsprosess er preget av mye manuelt arbeid.\n- 75 % av selgerne oppgir at de bruker minst halvparten av dagen på å registrere samme informasjon flere steder.\n- Det er også problemer med oversikt og kontroll over lagerbeholdningen.\n## Struktur på e-posten\nE-posten skal inneholde følgende seksjoner:\n1. TL;DR (For lang, leste ikke) – kort oppsummering\n2. Bakgrunn – hvorfor dagens løsning ikke fungerer\n3. Statistikk– tall og data som støtter behovet for endring\n4. Løsningsforslag – hvordan Microsoft Dynamics kan hjelpe\n5. Takk – anerkjennelse av salgsavdelingen og deres innsats\n## Tone og stil\n- Klart og kortfattet språk\n- Selvsikker, men vennlig",
+          "order": 5
+        },
+        {
+          "id": "prompt_194",
+          "text": "# Oppgave\nSammenlign frakttilbud for sending av paller fra Oslo til to destinasjoner.\n## Fraktinfo\n- Fra: Oslo\n- Til: - Stavanger: 2 paller á 500 kg - Berlin: 4 paller á 500 kg\n- Klar for sending: 26. mai\n## Krav\n- Sammenlign pris, leveringstid og eventuelle spesielle betingelser\n- Presenter resultatet i en oversiktlig tabell\n- Gi en kort anbefaling til slutt\n## Struktur\nEposten skal inneholde følgende seksjoner:\n1. Oppsummere vårt krav\n2. Oppsummering – Kort oppsummering av hvert tilbud\n3. Utregning – Vis utregning og sammenligning av pris\n4. Anbefaling – En kort anbefaling av beste tilbud\n## Tone og stil - Profesjonell og tydelig",
+          "order": 6
+        }
+      ],
+      "order": 46
+    }
+  ],
+  "kurser": []
+}
